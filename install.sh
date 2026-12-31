@@ -61,7 +61,6 @@ sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.
        https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
 
 install .config/nvim
-nvim +PlugUpdate '+qa!'
 
 echo -n "Installing: \"firefoxUser.js\"... "
 dir=$PWD
@@ -116,7 +115,7 @@ installPkgs() {
 		notification-daemon polkit-gnome picom feh less \
 		arc-gtk-theme gnome-themes-extra arc-icon-theme breeze-icons papirus-icon-theme \
 		confuse dash \
-		zoxide github-cli
+		zoxide github-cli nvim
 
 	cd ~/src
 	git clone https://github.com/techflashYT/i3status-mod
@@ -128,6 +127,7 @@ installPkgs() {
 }
 
 installPkgs
+nvim +PlugUpdate '+qa!'
 
 echo "Disabling services..."
 systemctl --user disable --now at-spi-dbus-bus
