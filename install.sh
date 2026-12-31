@@ -115,7 +115,7 @@ installPkgs() {
 		notification-daemon polkit-gnome picom feh less \
 		arc-gtk-theme gnome-themes-extra arc-icon-theme breeze-icons papirus-icon-theme \
 		confuse dash \
-		zoxide github-cli nvim
+		zoxide github-cli neovim
 
 	cd ~/src
 	git clone https://github.com/techflashYT/i3status-mod
