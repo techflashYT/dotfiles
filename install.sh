@@ -10,7 +10,7 @@ installPkgs=true
 
 asRoot() {
 	if command -v sudo &> /dev/null; then
-		sudo $@ < /dev/tty0
+		sudo -S $@
 	else
 		su -c "$@" < /dev/tty0
 	fi
