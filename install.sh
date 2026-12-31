@@ -136,7 +136,7 @@ asRoot systemctl disable --now systemd-userdbd.socket
 asRoot systemctl mask systemd-userdbd systemd-userdbd.socket
 
 # replace /bin/sh with dash
-ln -sf dash /bin/sh
+asRoot ln -sf dash /bin/sh
 
 echo "setting up /etc/environment"
 
