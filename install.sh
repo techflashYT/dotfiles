@@ -112,10 +112,10 @@ installPkgs() {
 		ttf-dejavu-nerd ttf-dejavu ttf-firacode-nerd \
 		zsh spaceship-prompt zsh-syntax-highlighting zsh-autosuggestions \
 		xorg-server xorg-xinit libxcomposite \
-		notification-daemon polkit-gnome picom feh less \
+		notification-daemon polkit-gnome picom feh less rxvt-unicode \
 		arc-gtk-theme gnome-themes-extra arc-icon-theme breeze-icons papirus-icon-theme \
 		confuse dash \
-		zoxide github-cli neovim
+		zoxide github-cli neovim meson
 
 	cd ~/src
 	git clone https://github.com/techflashYT/i3status-mod
